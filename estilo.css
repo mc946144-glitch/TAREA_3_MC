@@ -1,0 +1,77 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff0f5;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.titulo {
+  color: #ff8fab;
+  font-size: 2em;
+  margin-top: 20px;
+  animation: aparecer 2s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.boton {
+  background-color: #ffb6c1;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+.boton:hover {
+  background-color: #ff8fab;
+  transform: scale(1.1);
+}
+
+.nombre {
+  font-weight: bold;
+  color: #ff6b81;
+  font-size: 1.2em;
+}
+
+.galeria img {
+  border-radius: 10px;
+  margin: 10px;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+.img1:hover { transform: rotate(10deg); }
+.img2:hover { transform: scale(1.2); }
+.img3:hover { filter: brightness(1.3); }
+.img4:hover { transform: translateY(-10px); }
+.img5:hover { border: 5px solid #ff8fab; }
+
+.tabla {
+  margin: 30px auto;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+.tabla th, .tabla td {
+  border: 2px solid #ffb6c1;
+  padding: 10px;
+}
+
+.encabezado {
+  background-color: #ffe6ea;
+  animation: brillar 2s infinite alternate;
+}
+
+@keyframes brillar {
+  from { background-color: #ffe6ea; }
+  to { background-color: #ffb6c1; }
+}
